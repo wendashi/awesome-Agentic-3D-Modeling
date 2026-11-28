@@ -142,6 +142,8 @@
 ### Agentic 3D Simulation
 1. [Eureka: Human-Level Reward Design via Coding Large Language Models](https://eureka-research.github.io/) - **arXiv 2023** | LLM-generated reward code, reinforcement learning, robot simulation and policy optimization <a href="https://github.com/eureka-research/Eureka" title="GitHub Repo"><img src="https://img.shields.io/github/stars/eureka-research/Eureka.svg?style=social" alt="Stars"></a>
 
+2. [RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://ghadinehme.com/robobuilder.github.io/) - **arXiv 2026** | Coding-agent hardware and control co-design, simulation iteration, custom 3D-printed parts, and video-driven simulator correction and redesign <a href="https://github.com/ghadinehme/RoboBuilder" title="GitHub Repo"><img src="https://img.shields.io/github/stars/ghadinehme/RoboBuilder.svg?style=social" alt="Stars"></a>
+
 <a id="executable-world-models-physical-reasoning"></a>
 ### Executable World Models & Physical Reasoning
 
@@ -176,6 +178,8 @@
 8. [BlenderGym: Benchmarking Foundational Model Systems for Graphics Editing](https://blendergym.github.io/) - **CVPR 2025** | Benchmark for foundational-model systems performing graphics editing in Blender <a href="https://github.com/richard-guyunqi/BlenderGym-Open" title="GitHub Repo"><img src="https://img.shields.io/github/stars/richard-guyunqi/BlenderGym-Open.svg?style=social" alt="Stars"></a>
 
 9. [BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs](https://neurips.cc/virtual/2026/poster/151100) - **NeurIPS 2026** | Framework for training and evaluating reactive MLLM-based 3D graphics editing
+
+10. [CADTestBench: Text-to-CAD Evaluation with CADTests](https://dimitrismallis.github.io/cadtests/) - **NeurIPS 2026 Evaluation Track** | Executable B-Rep tests for prompt compliance, deterministic failure feedback, and test-guided iterative CAD refinement <a href="https://github.com/dimitrismallis/CADTestBench" title="GitHub Repo"><img src="https://img.shields.io/github/stars/dimitrismallis/CADTestBench.svg?style=social" alt="Stars"></a>
 
 <a id="agentic-3d-generation-for-2d-creation"></a>
 ### Agentic 3D Generation For 2D Creation
@@ -215,23 +219,27 @@
 
 2. [Embodied CAD: Solver-Grounded LLM Agents for Parametric B-Rep Assembly Modeling](https://arxiv.org/abs/2606.31252) - **arXiv 2026** | Parametric assemblies, exact-kernel feedback, solver-grounded planning and repair
 
-3. [CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers](https://cadassistant.github.io/) - **ICCV 2025** | Tool-augmented vision-language models for generic CAD tasks <a href="https://github.com/dimitrismallis/CAD-Assistant" title="GitHub Repo"><img src="https://img.shields.io/github/stars/dimitrismallis/CAD-Assistant.svg?style=social" alt="Stars"></a>
+3. [CAD-Factory: Multi-Agent CAD Code Generation](https://doi.org/10.1145/3799902.3811067) - **SIGGRAPH Asia 2026** | Manager-programmer-reviewer agents, hierarchical CAD program synthesis, geometric validation, and editor-viewer refinement
 
-4. [CAD-Recode: Reverse Engineering CAD Code from Point Clouds](https://github.com/filaPro/cad-recode) - **ICCV 2025** | Reverse engineering executable CAD code from point clouds <a href="https://github.com/filaPro/cad-recode" title="GitHub Repo"><img src="https://img.shields.io/github/stars/filaPro/cad-recode.svg?style=social" alt="Stars"></a>
+4. [StepCAD: Mesh-to-CAD Code Generation via LLM Policy and Geometry-Guided Search](https://ghadinehme.com/stepcad.github.io/) - **NeurIPS 2026** | State-conditioned CAD policy, per-step kernel execution, and IoU-guided local program repair <a href="https://github.com/ghadinehme/StepCAD" title="GitHub Repo"><img src="https://img.shields.io/github/stars/ghadinehme/StepCAD.svg?style=social" alt="Stars"></a>
 
-5. [MeshCoder: LLM-Powered Structured Mesh Code Generation from Point Clouds](https://daibingquan.github.io/MeshCoder/) - **NeurIPS 2025** (listed as 2026 in the cited reference) | Structured mesh-code generation from point clouds <a href="https://github.com/InternRobotics/MeshCoder" title="GitHub Repo"><img src="https://img.shields.io/github/stars/InternRobotics/MeshCoder.svg?style=social" alt="Stars"></a>
+5. [CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers](https://cadassistant.github.io/) - **ICCV 2025** | Tool-augmented vision-language models for generic CAD tasks <a href="https://github.com/dimitrismallis/CAD-Assistant" title="GitHub Repo"><img src="https://img.shields.io/github/stars/dimitrismallis/CAD-Assistant.svg?style=social" alt="Stars"></a>
 
-6. [Generating CAD Code with Vision-Language Models for 3D Designs](https://github.com/Kamel773/CAD_Code_Generation) - **ICLR 2025** | CADCodeVerify framework for generating and verifying CAD code with vision-language models <a href="https://github.com/Kamel773/CAD_Code_Generation" title="GitHub Repo"><img src="https://img.shields.io/github/stars/Kamel773/CAD_Code_Generation.svg?style=social" alt="Stars"></a>
+6. [CAD-Recode: Reverse Engineering CAD Code from Point Clouds](https://github.com/filaPro/cad-recode) - **ICCV 2025** | Reverse engineering executable CAD code from point clouds <a href="https://github.com/filaPro/cad-recode" title="GitHub Repo"><img src="https://img.shields.io/github/stars/filaPro/cad-recode.svg?style=social" alt="Stars"></a>
 
-7. [Shpigford/nurb](https://github.com/Shpigford/nurb) - Agentic CAD for 3D printing using parametric B-rep solids, exact-geometry printability checks, slicer estimates, stress analysis, and print-ready 3MF export. <a href="https://github.com/Shpigford/nurb" title="GitHub Repo"><img src="https://img.shields.io/github/stars/Shpigford/nurb.svg?style=social" alt="Stars"></a>
+7. [MeshCoder: LLM-Powered Structured Mesh Code Generation from Point Clouds](https://daibingquan.github.io/MeshCoder/) - **NeurIPS 2025** (listed as 2026 in the cited reference) | Structured mesh-code generation from point clouds <a href="https://github.com/InternRobotics/MeshCoder" title="GitHub Repo"><img src="https://img.shields.io/github/stars/InternRobotics/MeshCoder.svg?style=social" alt="Stars"></a>
 
-8. [datadrivenconstruction/cad2data-Revit-IFC-DWG-DGN](https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG-DGN) - AI Agent-enabled workflow for automated conversion of CAD files <a href="https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG-DGN" title="GitHub Repo"><img src="https://img.shields.io/github/stars/datadrivenconstruction/cad2data-Revit-IFC-DWG-DGN.svg?style=social" alt="Stars"></a>
+8. [Generating CAD Code with Vision-Language Models for 3D Designs](https://github.com/Kamel773/CAD_Code_Generation) - **ICLR 2025** | CADCodeVerify framework for generating and verifying CAD code with vision-language models <a href="https://github.com/Kamel773/CAD_Code_Generation" title="GitHub Repo"><img src="https://img.shields.io/github/stars/Kamel773/CAD_Code_Generation.svg?style=social" alt="Stars"></a>
 
-9. [datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR](https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR) - Open multilingual construction cost database <a href="https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR" title="GitHub Repo"><img src="https://img.shields.io/github/stars/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR.svg?style=social" alt="Stars"></a>
+9. [Shpigford/nurb](https://github.com/Shpigford/nurb) - Agentic CAD for 3D printing using parametric B-rep solids, exact-geometry printability checks, slicer estimates, stress analysis, and print-ready 3MF export. <a href="https://github.com/Shpigford/nurb" title="GitHub Repo"><img src="https://img.shields.io/github/stars/Shpigford/nurb.svg?style=social" alt="Stars"></a>
 
-10. [atopile/atopile](https://github.com/atopile/atopile) - Design circuit boards with code! Get software-like design reuse, validation, version control and collaboration in hardware. <a href="https://github.com/atopile/atopile" title="GitHub Repo"><img src="https://img.shields.io/github/stars/atopile/atopile.svg?style=social" alt="Stars"></a>
+10. [datadrivenconstruction/cad2data-Revit-IFC-DWG-DGN](https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG-DGN) - AI Agent-enabled workflow for automated conversion of CAD files <a href="https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG-DGN" title="GitHub Repo"><img src="https://img.shields.io/github/stars/datadrivenconstruction/cad2data-Revit-IFC-DWG-DGN.svg?style=social" alt="Stars"></a>
 
-11. [assalas/pcb-designer-ai-agent](https://github.com/assalas/pcb-designer-ai-agent) - Intelligent AI-powered PCB design automation tool using ML for component placement and routing optimization. <a href="https://github.com/assalas/pcb-designer-ai-agent" title="GitHub Repo"><img src="https://img.shields.io/github/stars/assalas/pcb-designer-ai-agent.svg?style=social" alt="Stars"></a>
+11. [datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR](https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR) - Open multilingual construction cost database <a href="https://github.com/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR" title="GitHub Repo"><img src="https://img.shields.io/github/stars/datadrivenconstruction/OpenConstructionEstimate-DDC-CWICR.svg?style=social" alt="Stars"></a>
+
+12. [atopile/atopile](https://github.com/atopile/atopile) - Design circuit boards with code! Get software-like design reuse, validation, version control and collaboration in hardware. <a href="https://github.com/atopile/atopile" title="GitHub Repo"><img src="https://img.shields.io/github/stars/atopile/atopile.svg?style=social" alt="Stars"></a>
+
+13. [assalas/pcb-designer-ai-agent](https://github.com/assalas/pcb-designer-ai-agent) - Intelligent AI-powered PCB design automation tool using ML for component placement and routing optimization. <a href="https://github.com/assalas/pcb-designer-ai-agent" title="GitHub Repo"><img src="https://img.shields.io/github/stars/assalas/pcb-designer-ai-agent.svg?style=social" alt="Stars"></a>
 
 
 <a id="game-development-framework"></a>
