@@ -212,6 +212,8 @@
 
 5. [meshy-dev/meshy-3d-agent](https://github.com/meshy-dev/meshy-3d-agent) - Agent skills for Meshy workflows including text/image-to-3D, retexturing, remeshing, rigging, animation, and printability preparation. <a href="https://github.com/meshy-dev/meshy-3d-agent" title="GitHub Repo"><img src="https://img.shields.io/github/stars/meshy-dev/meshy-3d-agent.svg?style=social" alt="Stars"></a>
 
+6. [flatlogic/cadground](https://github.com/flatlogic/cadground) - Open-source 3D agent harness for real-world scans, using MCP and a virtual drone to inspect captured geometry, take measurements and reconstruct editable CAD. <a href="https://github.com/flatlogic/cadground" title="GitHub Repo"><img src="https://img.shields.io/github/stars/flatlogic/cadground.svg?style=social" alt="Stars"></a>
+
 <a id="cad-engineering-design"></a>
 ### CAD & Engineering Design
 
