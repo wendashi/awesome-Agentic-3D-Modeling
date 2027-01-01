@@ -212,6 +212,8 @@
 
 5. [meshy-dev/meshy-3d-agent](https://github.com/meshy-dev/meshy-3d-agent) - Agent skills for Meshy workflows including text/image-to-3D, retexturing, remeshing, rigging, animation, and printability preparation. <a href="https://github.com/meshy-dev/meshy-3d-agent" title="GitHub Repo"><img src="https://img.shields.io/github/stars/meshy-dev/meshy-3d-agent.svg?style=social" alt="Stars"></a>
 
+6. [quady3dai/quady3d-tools](https://github.com/quady3dai/quady3d-tools) - MCP server and agent skill for generating 3D models from text or images, checking credit costs, and retrieving assets from existing jobs. Cloud generation requires a Quady3D API key and credits. <a href="https://github.com/quady3dai/quady3d-tools" title="GitHub Repo"><img src="https://img.shields.io/github/stars/quady3dai/quady3d-tools.svg?style=social" alt="Stars"></a>
+
 <a id="cad-engineering-design"></a>
 ### CAD & Engineering Design
 
